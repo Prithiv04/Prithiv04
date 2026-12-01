@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="GitHub Engineering Activity Contribution Graph">
   <title>GitHub Engineering Activity · @Prithiv04</title>
-  <desc>Real GitHub contribution graph showing 500+ contributions across 53 weeks (NOV 2025 — NOV 2026). Pipeline: CODE -> SYSTEM -> VERIFY -> SHIP.</desc>
+  <desc>Real GitHub contribution graph showing 500+ contributions across 53 weeks (NOV 2025 — DEC 2026). Pipeline: CODE -> SYSTEM -> VERIFY -> SHIP.</desc>
 
   <defs>
     <linearGradient id="actBg" x1="0" y1="0" x2="0" y2="1">
@@ -25,7 +25,7 @@
 
   <text x="864.0" y="23" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9"
     fill="#8b949e" text-anchor="end" letter-spacing="1">
-    CONTRIBUTION SIGNAL &#160;·&#160; 53 WEEKS &#160;·&#160; <tspan fill="#f0f6fc" font-weight="700">500+ COMMITS</tspan> &#160;·&#160; <tspan fill="#39c5cf">139 ACTIVE DAYS</tspan>
+    CONTRIBUTION SIGNAL &#160;·&#160; 53 WEEKS &#160;·&#160; <tspan fill="#f0f6fc" font-weight="700">500+ COMMITS</tspan> &#160;·&#160; <tspan fill="#39c5cf">140 ACTIVE DAYS</tspan>
   </text>
 
   <!-- Month Labels -->
@@ -42,6 +42,7 @@
     <text x="632.5" y="56.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#8b949e" letter-spacing="1">SEP</text>
     <text x="686.5" y="56.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#8b949e" letter-spacing="1">OCT</text>
     <text x="754.0" y="56.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#8b949e" letter-spacing="1">NOV</text>
+    <text x="808.0" y="56.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#8b949e" letter-spacing="1">DEC</text>
   </g>
 
   <!-- Weekday Labels -->
@@ -418,7 +419,8 @@
     <rect x="794.5" y="131.5" width="10.0" height="10.0" rx="2" fill="#1b3858" stroke="#234b76" stroke-width="0.8" opacity="0.85"><title>2026-11-27: 1 commits</title></rect>
     <rect x="794.5" y="145.0" width="10.0" height="10.0" rx="2" fill="#1b3858" stroke="#234b76" stroke-width="0.8" opacity="0.85"><title>2026-11-28: 1 commits</title></rect>
     <rect x="808.0" y="64.0" width="10.0" height="10.0" rx="2" fill="#1b3858" stroke="#234b76" stroke-width="0.8" opacity="0.85"><title>2026-11-29: 1 commits</title></rect>
-    <rect x="808.0" y="77.5" width="10.0" height="10.0" rx="2" fill="#161b22" stroke="#21262d" stroke-width="0.8" opacity="0.6"><title>2026-11-30: No commits</title></rect>
+    <rect x="808.0" y="77.5" width="10.0" height="10.0" rx="2" fill="#1b3858" stroke="#234b76" stroke-width="0.8" opacity="0.85"><title>2026-11-30: 1 commits</title></rect>
+    <rect x="808.0" y="91.0" width="10.0" height="10.0" rx="2" fill="#161b22" stroke="#21262d" stroke-width="0.8" opacity="0.6"><title>2026-12-01: No commits</title></rect>
   </g>
 
 
