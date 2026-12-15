@@ -1,39 +1,39 @@
 {
   "username": "Prithiv04",
-  "fetched_at": "2026-12-14T02:48:16.312018+00:00",
-  "total_repos": 35,
-  "repos_sampled": 32,
-  "total_bytes": 18251773,
+  "fetched_at": "2026-12-15T09:01:57.698024+00:00",
+  "total_repos": 36,
+  "repos_sampled": 33,
+  "total_bytes": 18932169,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 6694786,
-      "percentage": 36.7,
-      "pct_display": "37%"
+      "bytes": 6696580,
+      "percentage": 35.4,
+      "pct_display": "35%"
     },
     {
       "name": "Solidity",
       "bytes": 4443206,
-      "percentage": 24.3,
-      "pct_display": "24%"
+      "percentage": 23.5,
+      "pct_display": "23%"
     },
     {
       "name": "Python",
       "bytes": 2837133,
-      "percentage": 15.5,
-      "pct_display": "16%"
+      "percentage": 15.0,
+      "pct_display": "15%"
     },
     {
       "name": "TypeScript",
-      "bytes": 1356002,
-      "percentage": 7.4,
-      "pct_display": "7%"
+      "bytes": 2033262,
+      "percentage": 10.7,
+      "pct_display": "11%"
     },
     {
       "name": "C",
       "bytes": 1004484,
-      "percentage": 5.5,
-      "pct_display": "6%"
+      "percentage": 5.3,
+      "pct_display": "5%"
     }
   ]
 }
