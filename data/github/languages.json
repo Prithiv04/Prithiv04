@@ -1,20 +1,20 @@
 {
   "username": "Prithiv04",
-  "fetched_at": "2026-12-16T05:20:18.569980+00:00",
+  "fetched_at": "2026-12-16T20:31:12.196689+00:00",
   "total_repos": 36,
   "repos_sampled": 33,
-  "total_bytes": 18932169,
+  "total_bytes": 18951459,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 6696580,
-      "percentage": 35.4,
+      "percentage": 35.3,
       "pct_display": "35%"
     },
     {
       "name": "Solidity",
       "bytes": 4443206,
-      "percentage": 23.5,
+      "percentage": 23.4,
       "pct_display": "23%"
     },
     {
@@ -25,8 +25,8 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2033262,
-      "percentage": 10.7,
+      "bytes": 2052704,
+      "percentage": 10.8,
       "pct_display": "11%"
     },
     {
