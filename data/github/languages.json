@@ -1,14 +1,14 @@
 {
   "username": "Prithiv04",
-  "fetched_at": "2026-12-18T02:58:39.640158+00:00",
+  "fetched_at": "2026-12-18T17:00:22.599713+00:00",
   "total_repos": 36,
   "repos_sampled": 33,
-  "total_bytes": 18943474,
+  "total_bytes": 18946461,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 6696580,
-      "percentage": 35.4,
+      "percentage": 35.3,
       "pct_display": "35%"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 2044781,
+      "bytes": 2047768,
       "percentage": 10.8,
       "pct_display": "11%"
     },
